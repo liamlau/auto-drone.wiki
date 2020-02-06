@@ -7,3 +7,4 @@
 
 #### Documentation
 * [Software Used](https://github.com/liamlau/auto-drone/wiki/Software-Used)
+* [Hardware Used](https://github.com/liamlau/auto-drone/wiki/Hardware-Used)
