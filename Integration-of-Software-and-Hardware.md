@@ -1,0 +1,1 @@
+This page will show how all of the components of the project interact with one another
