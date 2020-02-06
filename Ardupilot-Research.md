@@ -48,6 +48,8 @@ Now you've got Ardupilot and all the base models!
 
 Next, we need to install an Ardupilot plugin for Gazebo, to do that, type this code into a terminal:
 
+Currently having this problem: https://stackoverflow.com/questions/8197089/fatal-error-when-updating-submodule-using-git
+
 ```
 git clone https://github.com/khancyr/ardupilot_gazebo
 cd ardupilot_gazebo
