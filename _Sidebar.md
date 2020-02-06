@@ -1,5 +1,5 @@
 #### Getting Started
-* [Project Details](https://github.com/liamlau/auto-drone/wiki)
+* [Home](https://github.com/liamlau/auto-drone/wiki)
 * [Installation](https://github.com/liamlau/auto-drone/wiki/Installation-Information)
 
 #### Research
