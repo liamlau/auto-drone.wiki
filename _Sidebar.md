@@ -1,5 +1,6 @@
 #### Getting Started
 * [Project Details](https://github.com/liamlau/auto-drone/wiki)
+* [Installation](https://github.com/liamlau/auto-drone/wiki/Installation-Information)
 
 #### Research
 * [PX4](https://github.com/liamlau/auto-drone/wiki/PX4-Research)
