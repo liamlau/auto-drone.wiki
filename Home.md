@@ -1,4 +1,4 @@
-# Project Details
+## Project Details
 
 This project is being done to help myself learn ROS.
 
