@@ -2,7 +2,7 @@
 * Work in Progress
 
 #### Research
-* [PX4](https://github.com/liamlau/auto-drone/wiki/PX4-and-QGroundControl-Research)
+* [PX4](https://github.com/liamlau/auto-drone/wiki/PX4-Research)
 * [QGroundControl](https://github.com/liamlau/auto-drone/wiki/QGroundControl-Research)
 
 #### Documentation
