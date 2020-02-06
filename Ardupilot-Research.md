@@ -30,10 +30,14 @@ Here, we can follow these steps to have a drone model in a virtual space we can 
 
 **Disclaimer: Gazebo slowed down my laptop quite a bit, so need to look into options to alleviate those problems - also, this all takes a bit of time (40 mins?)**
 
+**Make sure you have enough disk space for this! (unsure on amount currently)**
+
 In a terminal (Type these in one at a time after the previous has finished):
 
 ```
 git clone https://github.com/ArduPilot/ardupilot
+cd ardupilot
+git submodule update --init --recursive
 Tools/environment_install/install-prereqs-ubuntu.sh -y
 . ~/.profile
 ```
