@@ -32,15 +32,25 @@ Here, we can follow these steps to have a drone model in a virtual space we can 
 
 **Disclaimer: Gazebo slowed down my laptop quite a bit, so need to look into options to alleviate those problems - also, this all takes a bit of time (40 mins?)**
 
-**Make sure you have enough disk space for this! (unsure on amount currently)**
-
-Currently having this problem: https://stackoverflow.com/questions/8197089/fatal-error-when-updating-submodule-using-git
+**Make sure you have enough disk space for this! (around 600mb)**
 
 In a terminal (Type these in one at a time after the previous has finished):
 
 ```
 git clone https://github.com/ArduPilot/ardupilot
 cd ardupilot
+code .gitmodules
+```
+
+From here, you want to change all of the `git:` in the file to `https://`. There are 7 urls you need to change, so they read
+
+```
+url = https://github.com/<rest of url>
+```
+Now you can safely type in the rest of the code below
+
+```
+git submodule sync
 git submodule update --init --recursive
 Tools/environment_install/install-prereqs-ubuntu.sh -y
 . ~/.profile
