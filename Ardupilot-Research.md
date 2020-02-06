@@ -2,7 +2,7 @@ From researching the different types of autopilot that can be used, Ardupilot se
 
 ***
 
-#### Getting Started
+### Getting Started
 
 [Installing MAVROS (not sure when to use this yet)](https://github.com/liamlau/auto-drone/wiki)
 
@@ -10,7 +10,9 @@ From researching the different types of autopilot that can be used, Ardupilot se
 
 [How to connect RPi with flight controller via MAVLink](https://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html)
 
-#### Simulating a Drone
+***
+
+### Simulating a Drone
 
 Here, we can follow these steps to have a drone model in a virtual space we can develop for (without the required hardware)
 
@@ -21,3 +23,44 @@ Here, we can follow these steps to have a drone model in a virtual space we can 
 [Gazebo with Ardupilot SITL](https://ardupilot.org/dev/docs/using-gazebo-simulator-with-sitl.html)
 
 [Bunch of useful Ardupilot stuff](https://ardupilot.org/dev/docs/using-sitl-for-ardupilot-testing.html#using-sitl-for-ardupilot-testing)
+
+***
+
+### Code Steps in Linux to get SITL working with Gazebo
+
+In a terminal (Type these in one at a time after the previous has finished):
+
+```
+git clone https://github.com/ArduPilot/ardupilot
+Tools/environment_install/install-prereqs-ubuntu.sh -y
+. ~/.profile
+```
+
+Now you've got Ardupilot and all the base models!
+
+Next, we need to install an Ardupilot plugin for Gazebo, to do that, type this code into a terminal:
+
+```
+git clone https://github.com/khancyr/ardupilot_gazebo
+cd ardupilot_gazebo
+mkdir build
+cd build
+cmake ..
+make -j4
+sudo make install
+```
+
+Then, all we need to do, is start Gazebo in a world:
+
+```
+gazebo --verbose worlds/iris_arducopter_runway.world
+```
+
+Then, import a model:
+
+```
+cd ~/ardupilot/ArduCopter
+../Tools/autotest/sim_vehicle.py -f gazebo-iris --console --map
+```
+
+If this has all worked, you should see a flying drone! Congrats, you've successfully configured Gazebo to work with Ardupilot!
