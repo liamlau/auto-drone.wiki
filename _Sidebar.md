@@ -9,4 +9,4 @@
 #### Documentation
 * [Software](https://github.com/liamlau/auto-drone/wiki/Software-Used)
 * [Hardware](https://github.com/liamlau/auto-drone/wiki/Hardware-Used)
-* [Software Integration Info](https://github.com/liamlau/auto-drone/wiki/Software-Integration-Info)
+* [Software Integration](https://github.com/liamlau/auto-drone/wiki/Software-Integration-Info)
