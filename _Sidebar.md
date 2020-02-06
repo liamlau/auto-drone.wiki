@@ -6,4 +6,4 @@
 * [QGroundControl](https://github.com/liamlau/auto-drone/wiki/QGroundControl-Research)
 
 #### Documentation
-* WiP
+* [Software Used](https://github.com/liamlau/auto-drone/wiki/Software-Used)
