@@ -34,6 +34,8 @@ Here, we can follow these steps to have a drone model in a virtual space we can 
 
 **Make sure you have enough disk space for this! (unsure on amount currently)**
 
+Currently having this problem: https://stackoverflow.com/questions/8197089/fatal-error-when-updating-submodule-using-git
+
 In a terminal (Type these in one at a time after the previous has finished):
 
 ```
@@ -47,8 +49,6 @@ Tools/environment_install/install-prereqs-ubuntu.sh -y
 Now you've got Ardupilot and all the base models!
 
 Next, we need to install an Ardupilot plugin for Gazebo, to do that, type this code into a terminal:
-
-Currently having this problem: https://stackoverflow.com/questions/8197089/fatal-error-when-updating-submodule-using-git
 
 ```
 git clone https://github.com/khancyr/ardupilot_gazebo
