@@ -1,5 +1,5 @@
 #### Getting Started
-* Software + Hardware being used
+* [Software/Hardware being used](https://github.com/liamlau/auto-drone/wiki/Software-and-Hardware)
 
 #### Research
 * [PX4](https://github.com/liamlau/auto-drone/wiki/PX4-and-QGroundControl-Research)
