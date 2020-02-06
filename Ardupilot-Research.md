@@ -64,6 +64,8 @@ Then, all we need to do, is start Gazebo in a world:
 gazebo --verbose worlds/iris_arducopter_runway.world
 ```
 
+**If you can't start a Gazebo session because it says there is currently one running, then type:** `killall gzserver`
+
 Then, import a model:
 
 ```
