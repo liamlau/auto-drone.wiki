@@ -63,4 +63,4 @@ cd ~/ardupilot/ArduCopter
 ../Tools/autotest/sim_vehicle.py -f gazebo-iris --console --map
 ```
 
-If this has all worked, you should see a flying drone! Congrats, you've successfully configured Gazebo to work with Ardupilot!
+If this has all worked, you should see a flying drone! Congrats, you've successfully configured Gazebo to work with Ardupilot! Next steps are integrating it with ROS, and coding it yourself to do what you want it to do
