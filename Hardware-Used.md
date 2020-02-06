@@ -1,1 +1,1 @@
-Placeholder
+This page will show all hardware to be used in the project, as well as how to connect it
