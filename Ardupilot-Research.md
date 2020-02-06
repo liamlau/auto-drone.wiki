@@ -47,6 +47,23 @@ From here, you want to change all of the `git:` in the file to `https://`. There
 ```
 url = https://github.com/<rest of url>
 ```
+
+Now go back to the console and type in:
+
+```
+cd modules/mavlink
+code .gitmodules
+```
+
+And do the same process as before (changing the url)
+
+Then!
+
+```
+git submodule sync
+cd ../../
+```
+
 Now you can safely type in the rest of the code below
 
 ```
