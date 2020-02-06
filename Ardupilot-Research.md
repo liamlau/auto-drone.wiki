@@ -87,7 +87,7 @@ make -j4
 sudo make install
 ```
 
-Then, all we need to do, is start Gazebo in a world:
+Then, all we need to do, is start Gazebo in a world (This also imports a model):
 
 ```
 gazebo --verbose worlds/iris_arducopter_demo.world
@@ -95,7 +95,7 @@ gazebo --verbose worlds/iris_arducopter_demo.world
 
 **If you can't start a Gazebo session because it says there is currently one running, then type:** `killall gzserver`
 
-Then, import a model:
+Then, try to get it to move! (this step takes a while because it needs to compile a bunch of things, but it should only need to do this compilation once)
 
 ```
 cd ~/ardupilot/ArduCopter
