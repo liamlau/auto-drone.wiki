@@ -1,5 +1,5 @@
 #### Getting Started
-* WiP
+* Software + Hardware being used
 
 #### Research
 * [PX4](https://github.com/liamlau/auto-drone/wiki/PX4-and-QGroundControl-Research)
