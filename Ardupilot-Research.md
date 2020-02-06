@@ -22,6 +22,8 @@ Here, we can follow these steps to have a drone model in a virtual space we can 
 
 [Gazebo with Ardupilot SITL](https://ardupilot.org/dev/docs/using-gazebo-simulator-with-sitl.html)
 
+[Choosing a ground station](https://ardupilot.org/copter/docs/common-choosing-a-ground-station.html)
+
 [Bunch of useful Ardupilot stuff](https://ardupilot.org/dev/docs/using-sitl-for-ardupilot-testing.html#using-sitl-for-ardupilot-testing)
 
 ***
