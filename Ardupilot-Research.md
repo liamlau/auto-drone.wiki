@@ -28,6 +28,8 @@ Here, we can follow these steps to have a drone model in a virtual space we can 
 
 ### Code Steps in Linux to get SITL working with Gazebo
 
+**Disclaimer: Gazebo slowed down my laptop quite a bit, so need to look into options to alleviate those problems**
+
 In a terminal (Type these in one at a time after the previous has finished):
 
 ```
