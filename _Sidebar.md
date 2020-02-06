@@ -1,5 +1,5 @@
 #### Getting Started
-* Work in Progress
+* [Project Details](https://github.com/liamlau/auto-drone/wiki)
 
 #### Research
 * [PX4](https://github.com/liamlau/auto-drone/wiki/PX4-Research)
