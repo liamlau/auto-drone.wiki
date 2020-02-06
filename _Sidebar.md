@@ -6,5 +6,5 @@
 * [QGroundControl](https://github.com/liamlau/auto-drone/wiki/QGroundControl-Research)
 
 #### Documentation
-* [Software being used](https://github.com/liamlau/auto-drone/wiki/Software-Used)
-* [Hardware being used](https://github.com/liamlau/auto-drone/wiki/Hardware-Used)
+* [Software](https://github.com/liamlau/auto-drone/wiki/Software-Used)
+* [Hardware](https://github.com/liamlau/auto-drone/wiki/Hardware-Used)
