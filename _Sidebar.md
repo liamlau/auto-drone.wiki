@@ -5,6 +5,7 @@
 #### Research
 * [PX4](https://github.com/liamlau/auto-drone/wiki/PX4-Research)
 * [QGroundControl](https://github.com/liamlau/auto-drone/wiki/QGroundControl-Research)
+* [Ardupilot](https://github.com/liamlau/auto-drone/wiki/Ardupilot-Research)
 
 #### Documentation
 * [Software](https://github.com/liamlau/auto-drone/wiki/Software-Used)
