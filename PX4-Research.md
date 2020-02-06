@@ -1,5 +1,3 @@
-# PX4 Research (autopilot system)
-
 [Getting started with PX4](https://docs.px4.io/master/en/index.html)
 
 [Using ROS with PX4 and Gazebo](https://dev.px4.io/v1.9.0/en/simulation/ros_interface.html)
