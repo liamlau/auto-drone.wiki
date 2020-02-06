@@ -1,5 +1,3 @@
-# QGroundControl Research
-
 [QGroundControl User Guide (key features + general information)](https://docs.qgroundcontrol.com/en/)
 
 [QGroundControl Dev Guide](https://github.com/mavlink/qgc-dev-guide/tree/master/en)
