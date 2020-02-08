@@ -98,8 +98,10 @@ gazebo --verbose worlds/iris_arducopter_demo.world
 Then, try to get it to move! (this step takes a while because it needs to compile a bunch of things, but it should only need to do this compilation once)
 
 ```
-cd ~/ardupilot/ArduCopter
-../Tools/autotest/sim_vehicle.py -f gazebo-iris --console --map
+cd ~/ardupilot
+../Tools/autotest/sim_vehicle.py -v ArduCopter --console --map
 ```
 
-If this has all worked, you should see a flying drone! Congrats, you've successfully configured Gazebo to work with Ardupilot! Next steps are integrating it with ROS, and coding it yourself to do what you want it to do
+[Link to drone instructions](https://github.com/AS4SR/general_info/wiki/ArduPilot:-Instructions-to-set-up-and-run-an-autopilot-using-SITL-and-Gazebo-simulator)
+
+If this has all worked, you should see a drone! Congrats, you've successfully configured Gazebo to work with Ardupilot! Next steps are integrating it with ROS, and coding it yourself to do what you want it to do
